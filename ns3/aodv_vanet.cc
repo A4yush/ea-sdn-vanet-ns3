@@ -1,6 +1,6 @@
-/* AODV Baseline VANET — v9 (optimized + corridor support)
+/* AODV Baseline VANET — v9
  *
- 
+ * If someone wants to use sumo validation please, generate .tcl from osm
  * Corridor scenario (--junction=corridor):
  *   - 8000m x 30m corridor (Kalanki-Koteshwor)
  *   - 9 RSUs spaced 1km apart at x = 0, 1000, ..., 8000m
