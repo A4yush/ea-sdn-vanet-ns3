@@ -1,4 +1,4 @@
-# This was what I did for my thesis for masters, tweak for your need after downloading.
+
 # EA-SDN VANET: AODV vs SDN (OLSR) vs Energy-Aware SDN in NS-3.41
 
 NS-3 simulation code and analysis scripts for the Master of Computer Science research project
