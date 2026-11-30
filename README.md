@@ -140,4 +140,4 @@ If you use this code, please cite the project report (add the DOI or Zenodo link
 TODO: add a `LICENSE` file (for example MIT, or CC BY 4.0 if you want credit required).
 
 ## Contact
-Aayush Khatiwada, Kathmandu, Nepal. TODO: add the e-mail or GitHub profile you want to share.
+Aayush Khatiwada, Kathmandu, Nepal. 
