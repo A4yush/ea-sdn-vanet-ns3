@@ -1,4 +1,3 @@
-
 # EA-SDN VANET: AODV vs SDN (OLSR) vs Energy-Aware SDN in NS-3.41
 
 NS-3 simulation code and analysis scripts for the Master of Computer Science research project
@@ -34,7 +33,7 @@ scripts/    run_all_simulations.sh   (Random Waypoint campaign, 36 runs)
             run_sumo_validation.sh   (SUMO campaign, 12 runs)
 analysis/   compare_results.py, compare_sumo_results.py, compare_sumo_results_recolor.py,
             compare_sumo_validation.py, generate_all_plots.py, generate_all_plots_recolor.py
-results/    (optional) CSV outputs, use your own o/p path if needed.
+results/    (optional) CSV outputs; any output folder can be used instead via --outDir
 ```
 
 ## Requirements
@@ -116,13 +115,12 @@ Each run writes two CSVs to `--outDir`:
 
 `protocol` is `aodv`, `sdn` or `energy_aware_sdn`. `run_sumo_validation.sh` renames its outputs to `*_low_sumo.csv`.
 
-## Regenerating the SUMO mobility trace
-> TODO: replace with the exact commands, versions and seed you used.
-
-Pipeline: OpenStreetMap export -> `netconvert` (SUMO network) -> `randomTrips.py` / routes -> `sumo --fcd-output` ->
+## SUMO mobility trace
+The SUMO campaign uses an NS-2 mobility trace of 599 vehicles on the Kathmandu road network, built with this pipeline:
+OpenStreetMap export -> `netconvert` (SUMO network) -> `randomTrips.py` / routes -> `sumo --fcd-output` ->
 `traceExporter.py --ns2mobility-output` -> renumber node IDs to 0..598 -> `kathmandu_move_renumbered.tcl`.
-The trace must cover the full simulation time, otherwise vehicles stop moving when it ends. The trace file is not
-included here because of its size (see the Releases page / Zenodo link: TODO).
+The trace must cover the full simulation time, otherwise vehicles stop moving when it ends.
+The trace file is not included because of its size; it is available from the author on request.
 
 ## Known limitations
 - **AODV on the corridor under SUMO (599 vehicles) aborts at about t = 32.9 s** because of a route-error (RERR) table overflow in
@@ -132,12 +130,12 @@ included here because of its size (see the Releases page / Zenodo link: TODO).
 - 5G NR is approximated by calibrating 802.11p parameters; no 3GPP NR PHY is implemented.
 
 ## Citation
-If you use this code, please cite the project report (add the DOI or Zenodo link here once available):
+If you use this code, please cite the project report:
 > A. Khatiwada, "Design and Performance Evaluation of a 5G-Enabled SDN-Based Energy-Efficient Vehicular Network Using NS-3,"
 > MCS research project, Lincoln University College, Malaysia, 2026.
 
 ## License
-TODO: add a `LICENSE` file (for example MIT, or CC BY 4.0 if you want credit required).
+Released under the MIT License
 
 ## Contact
-Aayush Khatiwada, Kathmandu, Nepal. 
+Aayush Khatiwada, Kathmandu, Nepal · shkhtwd@gmail.com
