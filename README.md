@@ -2,7 +2,7 @@
 
 NS-3 simulation code and analysis scripts for the Master of Computer Science research project
 **"Design and Performance Evaluation of a 5G-Enabled SDN-Based Energy-Efficient Vehicular Network Using NS-3"**
-(Aayush Khatiwada, Phoenix College of Management / Lincoln University College, Malaysia, 2026).
+(Aayush Khatiwada, Phoenix College of Management / Lincoln University College, Malaysia, 2026; Supervisor: Er. Santosh Dhungana).
 
 The project compares three routing architectures under identical PHY/MAC, traffic and mobility on real
 Kathmandu road geometry (Kalanki, Maharajgunj and Koteshwor junctions, and the 8 km Kalanki-Koteshwor corridor):
